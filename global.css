@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global app background to prevent white flashes */
+html, body, #root {
+  background-color: #0F212D;
+}
+
+/* React Native specific - prevent white backgrounds */
+.css-interop-1 {
+  background-color: #0F212D;
+}
